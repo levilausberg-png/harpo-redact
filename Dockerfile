@@ -8,7 +8,7 @@
 # Dependabot keeps the digest current. To build from a mirror or a base image of your own instead:
 #   docker build --build-arg PYTHON_IMAGE=registry.example.com/python:3.12-slim-bookworm .
 ARG PYTHON_IMAGE=python-base
-FROM python:3.12-slim-bookworm@sha256:34386ef0cb081344d7ec1c103ba398e6e9f64e9ab3a1509accc92a4e24a07258 AS python-base
+FROM python:3.14-slim-bookworm@sha256:e60ad028afdcdd14772a3d46decf0eaf616720f9102aeb4397a2045ff6718c3d AS python-base
 
 # ---------------------------------------------------------------- build stage
 FROM ${PYTHON_IMAGE} AS build
